@@ -103,6 +103,8 @@ available rather than suggesting a MIME type.
 Voice notes an organization *receives* can be transcribed automatically, but
 only when Bring-Your-Own Speech-to-Text is configured for the organization, under
 **Transcription** in the dashboard (**Transcrição** when it is in Portuguese).
+Setting it up is part of the paid plans, from Lobo Solitário; one already active
+keeps working after a plan change.
 Without it, an inbound voice note still arrives (transcription never blocks the message itself), but its transcript
 comes back unavailable with reason `not_configured`; the other five reasons
 (`provider_error`, `file_too_large`, `timeout`, `provider_not_supported`, `internal_error`) mean the
@@ -117,7 +119,8 @@ above to target a group.
 Media is sent by URL, and the URL has to be reachable when the send happens:
 Turbo Notify fetches the bytes from it. A copy is kept in the customer's own
 object storage when that is configured, which is what makes the media readable
-back later; it is not required in order to send.
+back later; it is not required in order to send. Setting storage up is part of the
+paid plans, from Lobo Solitário.
 
 Writing `@<number>` in message text mentions that person, e.g.
 `@5511999999999`. It is detected automatically.
@@ -158,8 +161,8 @@ memory, because they change.
 A message's *content* (its text, caption or media reference) also has a
 retention window that is shorter than its metadata. The window is counted in
 hours and depends on the plan and on the customer's choice: Gratuito keeps 4
-hours by default (or 1), Lobo Solitário keeps 12 by default and lets the
-customer choose 1, 4, 7 or 12, and Empresarial and Personalizado keep 12 by
+hours by default (or 1), Lobo Solitário keeps 24 by default and lets the
+customer choose 1, 4, 7, 12 or 24, and Empresarial and Personalizado keep 24 by
 default and let the customer choose 1, 4, 7, 12, 24 or 72 hours. Lobo Solitário
 and Empresarial subscriptions that already existed when these periods took effect
 keep the period they had until the customer changes it. `GET /v1/usage` (the

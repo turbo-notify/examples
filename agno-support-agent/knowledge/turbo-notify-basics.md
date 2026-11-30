@@ -104,7 +104,7 @@ Voice notes an organization *receives* can be transcribed automatically, but
 only when Bring-Your-Own Speech-to-Text is configured for the organization, under
 **Transcription** in the dashboard (**Transcrição** when it is in Portuguese).
 Setting it up is part of the paid plans, from Lobo Solitário; one already active
-keeps working after a plan change.
+keeps working on any plan, including after a plan change.
 Without it, an inbound voice note still arrives (transcription never blocks the message itself), but its transcript
 comes back unavailable with reason `not_configured`; the other five reasons
 (`provider_error`, `file_too_large`, `timeout`, `provider_not_supported`, `internal_error`) mean the
